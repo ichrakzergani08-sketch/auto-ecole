@@ -1,7 +1,7 @@
 
 import mysql.connector
 
-def connect_db():
+def connecte_db():
     try:
         db = mysql.connector.connect(
             host="localhost",
