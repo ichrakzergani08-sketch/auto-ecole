@@ -1,0 +1,18 @@
+start by converting sql to sqllite 
+use
+    mysql2sqlite -f creatio.sql -d data/store.db
+     this translate sql to db (for using sqllite )
+   and run comand sqllit_translator.py so pull the db 
+   as sqllite (keep in mind github dont wokr well with db)
+or just translate it using googel or some
+
+1---whe have sqllite 
+2--creat models oop of tables as class with 
+methods to manpalt them 
+#noteonly tack clone and change db after confirming
+
+#second note charts contain mathplot lib +numpy
+#analyse numpy +pandas
+#generate numpy+pandas
+#main hold all togather
+#or app for later

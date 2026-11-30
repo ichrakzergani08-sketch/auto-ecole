@@ -1,0 +1,13 @@
+#-for vscode terminal use------------------------------------------------------------------------------
+
+python -m venv venv
+ .\venv\Scripts\Activate.ps1;
+  pip install numpy pandas matplotlib
+pip install mysql-to-sqlite3
+python requirment/sqllit_translator.py
+
+#-for cmd use -----------------------------------------------------------------------------------------
+
+python -m venv venv && venv\Scripts\activate && pip install numpy pandas matplotlib
+
+# note think about it : idont know how
